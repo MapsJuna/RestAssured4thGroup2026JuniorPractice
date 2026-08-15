@@ -10,7 +10,7 @@ import static io.restassured.RestAssured.given;
 public class UserRequestBuilder {
 
     static String registeredUserId;
-    static String userToken;
+    static  String userToken;
 
 
     public static Response userRegistrationRequest(String firstname, String lastName, String email, String password, String groupId) {
@@ -31,7 +31,7 @@ public class UserRequestBuilder {
         return response;
     }
 
-    public static String userLogin(String email, String password) {
+    public static Response userLogin(String email, String password) {
         String apiPath = "/APIDEV/login";
         Response response = given()
                 .baseUri(BASE_URL)
@@ -43,7 +43,9 @@ public class UserRequestBuilder {
             .then()
                 .extract().response();
 
-        return response.jsonPath().getString("data.token");
+        userToken = response.jsonPath().getString("data.token");
+
+        return response;
     }
 
 

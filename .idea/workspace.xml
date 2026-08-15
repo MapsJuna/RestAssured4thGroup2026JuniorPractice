@@ -3,11 +3,12 @@
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
+  <component name="BackgroundAgentGlobalSettings">
+    <option name="selectedModelId" value="auto" />
+  </component>
   <component name="ChangeListManager">
     <list default="true" id="9962092e-809a-49c1-b42b-80944f3d2e01" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/commons/Routes.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/commons/Routes.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/payloadBuilder/UserPayload.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/payloadBuilder/UserPayload.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/requestBuilder/AdminRequestBuilder.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/requestBuilder/AdminRequestBuilder.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/requestBuilder/UserRequestBuilder.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/requestBuilder/UserRequestBuilder.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/test/UserTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/test/UserTests.java" afterDir="false" />
@@ -76,6 +77,7 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "TestNG.UserPayload.loginPayload.executor": "Run",
+    "TestNG.UserTests.executor": "Run",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "copilot.chat.legacySessionMetadata.migrated": "true",
     "git-widget-placeholder": "main",
@@ -88,7 +90,7 @@
     "project.structure.side.proportion": "0.0"
   }
 }]]></component>
-  <component name="RunManager">
+  <component name="RunManager" selected="TestNG.UserTests">
     <configuration name="UserPayload.loginPayload" type="TestNG" temporary="true" nameIsGenerated="true">
       <module name="RestAssured4thGroup2026" />
       <extension name="coverage">
@@ -107,8 +109,26 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="UserTests" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="RestAssured4thGroup2026" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="test" />
+      <option name="MAIN_CLASS_NAME" value="test.UserTests" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="TestNG.UserTests" />
         <item itemvalue="TestNG.UserPayload.loginPayload" />
       </list>
     </recent_temporary>

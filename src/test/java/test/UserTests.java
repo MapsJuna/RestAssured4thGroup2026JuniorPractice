@@ -3,12 +3,15 @@ package test;
 import com.github.javafaker.Faker;
 import io.restassured.response.Response;
 import org.testng.Assert;
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Test;
 import requestBuilder.AdminRequestBuilder;
 import requestBuilder.UserRequestBuilder;
 
 public class UserTests {
 
+    //declare variables to use in the Tests
     static String firstName;
     static String lastName;
     static String email;
@@ -17,6 +20,9 @@ public class UserTests {
 
     static Faker faker = new Faker();
 
+    //initialize the variables with random data before running the tests
+
+    @BeforeClass
     public static void setupData() {
         firstName = faker.name().firstName();
         lastName = faker.name().lastName();
@@ -35,7 +41,7 @@ public class UserTests {
     @Test(dependsOnMethods = "testUserRegistration")
     public void adminLogin() {
         // Implement the test logic for admin login
-        Response response = AdminRequestBuilder.adminLogin("AdminRequestBuilder.adminusername", "AdminRequestBuilder.adminPassword");
+        Response response = AdminRequestBuilder.adminLogin();
         response.then().log().all();
 
         Assert.assertEquals(200, response.getStatusCode());
@@ -45,7 +51,7 @@ public class UserTests {
     @Test(dependsOnMethods = "adminLogin")
     public void testUserApproval() {
         // Implement the test logic for user approval
-        Response response = AdminRequestBuilder.UserApproval();
+        Response response = AdminRequestBuilder.userApproval();
         response.then().log().all();
 
         Assert.assertEquals(200, response.getStatusCode());
